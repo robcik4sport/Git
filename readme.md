@@ -1,0 +1,1 @@
+Projekt stworzony wyłącznie w celach edukacyjnych.
